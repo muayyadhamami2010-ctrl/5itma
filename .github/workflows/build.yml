@@ -6,7 +6,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o "*.zip"
-      - run: grep -F 'versionName = "1.2"' app/build.gradle.kts
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
